@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Download progress",
+    "description": "Shows progress, speed, source and destination above the composer and keeps a separate history for each conversation."
+  }
+}
