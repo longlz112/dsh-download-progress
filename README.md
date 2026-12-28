@@ -2,6 +2,18 @@
 
 适用于 DeepSeek Harness（DSH）桌面版和 Web 版。可独立安装，无需修改 DSH 源码。
 
+[跳到安装步骤](#安装)
+
+## 运行截图
+
+**同时查看多个下载。** DSH 开始下载时，输入框上方会自动展开「下载记录」。图中两个 CSV 文件正在从本地演示服务器下载，每个任务都显示了进度、速度、保存目录和来源。
+
+![DSH 对话里的两条下载进度，products.csv 已下载 54%，orders.csv 已下载 37%](docs/screenshots/live-downloads.png)
+
+**回到原对话查看结果。** 重启 DSH 后，点击「下载记录」就能看到两个文件的完成状态、大小和用时。
+
+![重启 DSH 后重新展开下载记录，两个文件均已完成，绿色进度条显示 100%](docs/screenshots/download-history.png)
+
 ## 安装
 
 1. 打开 DSH 的插件管理页，点击「添加插件」。
